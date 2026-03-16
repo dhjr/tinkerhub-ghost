@@ -1,23 +1,29 @@
 <!DOCTYPE html>
+
 <html lang="{{@site.locale}}">
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>{{meta_title}}</title>
 
-    {{!-- Link your main CSS file --}}
+    {{!-- Linking the main CSS file here, which is assets/css/screen.css --}}
     <link rel="stylesheet" href="{{asset 'css/screen.css'}}" />
+    {{!-- Linking other CSS files  --}}
+    <link rel="stylesheet" href="{{asset 'css/header.css'}}" />
 
+    {{!-- Not actual header but Ghosted metadats header --}}
     {{ghost_head}}
 </head>
+
 <body class="{{body_class}}">
 
     {{!-- partials/header --}}
     {{> header}}
 
     <main class="site-main">
-        {{!-- This is where index.hbs and post.hbs content will be inserted --}}
+        {{!-- This is where index.hbs and post.hbs content and other content will be inserted --}}
         {{{body}}}
     </main>
 
@@ -30,4 +36,5 @@
     {{ghost_foot}}
 
 </body>
+
 </html>

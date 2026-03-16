@@ -1,0 +1,63 @@
+/* Header Container */
+.site-header {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center; /* Vertical centering */
+    justify-content: space-between; /* Pushes logo to left, nav to right */
+}
+
+/* Logo Section */
+.header-logo a {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-decoration: none;
+    color: #15171a;
+    letter-spacing: -0.5px;
+}
+
+.site-logo-img {
+    height: 32px; /* Control your logo height here */
+    width: auto;
+    display: block;
+}
+
+/* Navigation Menu */
+.header-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px; /* Space between links */
+}
+
+.header-nav ul li a {
+    text-decoration: none;
+    color: #5d686f;
+    font-weight: 700; /* As requested earlier: Bold names */
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.header-nav ul li a:hover {
+    color: #15171a;
+}
+
+/* Responsive: Stack on mobile if navigation is too long */
+@media (max-width: 600px) {
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
