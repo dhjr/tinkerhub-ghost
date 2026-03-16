@@ -1,0 +1,102 @@
+/* Global Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Global Link Reset */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Container for everything */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 4vw;
+}
+
+/* Header: Logo left, Nav right */
+.site-header .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.header-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+/* The Post Grid */
+.post-feed {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 4rem 2rem;
+    margin: 4rem 0;
+}
+
+/* Individual Post Card */
+.post-card a {
+    display: block;
+    color: inherit;
+}
+
+.post-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #eee;
+    transition: transform 0.2s ease-in-out;
+}
+
+.post-card a:hover img {
+    transform: scale(1.02);
+}
+
+.post-card h2 {
+    margin: 1rem 0 0.5rem;
+    font-size: 1.5rem;
+}
+
+/* Post Content Styles */
+.post-content {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 0 4vw;
+}
+
+.post-header {
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.post-title {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+.post-feature-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.post-body {
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.post-body p {
+    margin-bottom: 1.5rem;
+}

@@ -1,0 +1,22 @@
+{{!-- partials/header.hbs --}}
+<header class="site-header">
+    <div class="header-container">
+        
+        {{!-- 1. Logo or Site Title --}}
+        <div class="header-logo">
+            <a href="{{@site.url}}">
+                {{#if @site.logo}}
+                    <img src="{{@site.logo}}" alt="{{@site.title}}">
+                {{else}}
+                    {{@site.title}}
+                {{/if}}
+            </a>
+        </div>
+
+        {{!-- 2. Navigation Menu --}}
+        <nav class="header-nav">
+            {{navigation}} {{!-- This pulls from Ghost Admin -> Settings -> Navigation --}}
+        </nav>
+
+    </div>
+</header>
